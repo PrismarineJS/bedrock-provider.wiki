@@ -67,7 +67,7 @@ If the subchunk is serialized for disk (Persistence) then the palette size is wr
 
 If the subchunk is serialized over the network (Runtime) then the pelette size is a varint, followed by that many varints which are indexes to the global block palette.
 
-## Network
+## Network serialization
 
 ### Chunk Fetching Procedure
 
