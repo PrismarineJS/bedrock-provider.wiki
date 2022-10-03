@@ -112,7 +112,7 @@ The **Payload** section contains the following concatenated data:
 
 ### Scenario 3 (1.18 format+)
 
-If **LevelChunk** packet sent by server contains full chunk data (SubChunkCount == -1)…
+If **LevelChunk** packet sent by server doesn't contain full chunk data (SubChunkCount == -1)…
 
 The **Payload** section contains the following concatenated data:
 
